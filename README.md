@@ -1,7 +1,10 @@
 # Emberwild — Survive the Night
 
-An original 2D survival game for the make.fun bounty
-**“Make the best survival game”** (`best-survival-game-20261130-2200`).
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/aminmaghfuriprive/emberwild-survival-privem/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/aminmaghfuriprive/emberwild-survival-privem/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
+An original 2D survival game for the [make.fun bounty “Make the best survival game”](https://make.fun/bounty/best-survival-game-20261130-2200) (`best-survival-game-20261130-2200`).
 
 You are Ash, a survivor dropped in a wild clearing with nothing but an axe.
 Chop wood, crack stone, gather berries and fibre, and build a campfire before
